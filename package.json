@@ -7,7 +7,7 @@
   "type": "module",
   "scripts": {
     "reproduce": "node scripts/reproduce.mjs",
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "devDependencies": {
     "solc": "0.8.26"
