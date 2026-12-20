@@ -82,6 +82,17 @@ launched before an update stay listed. The same check is available as a command 
 | `artifacts/ArcluneToken.json` | Compiler, ABI, creation bytecode, masked runtime length, immutable slots, masked runtime SHA-256 |
 | `artifacts/ArcluneToken.legacy.json` | The same fields for earlier builds, as a list |
 
+## Build and test
+
+Needs Node 20 or later.
+
+```bash
+git clone https://github.com/Arclune-apps/contracts
+cd contracts
+npm ci
+npm test        # 7 tests: the rebuild matches the artifact and the ABI has no owner, mint, burn, pause, blacklist or tax function
+```
+
 ## Reproduce the build
 
 Compiler `solc 0.8.26`, optimizer on with 200 runs, EVM version `cancun`. No Foundry is needed: the script uses `solc-js`.
@@ -112,6 +123,12 @@ ABI has no owner, mint, burn, pause, blacklist or tax function.
 | Robinhood Chain | 4663 |
 | Robinhood Chain development network | 46630 |
 
+## Related
+
+- [interfaces](https://github.com/Arclune-apps/interfaces): the ABI and the contract addresses
+- [docs](https://github.com/Arclune-apps/docs): how the Launchpad and Explore work
+- [verify](https://github.com/Arclune-apps/verify): checks that an address is an Arclune token from your own machine
+
 ## License
 
-[MIT](LICENSE)
+MIT
