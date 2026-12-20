@@ -10,7 +10,7 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "solc": "0.8.26"
+    "solc": "0.9.0"
   },
   "engines": {
     "node": ">=20"
