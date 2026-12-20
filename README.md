@@ -1,6 +1,6 @@
 # Arclune contracts
 
-The Solidity contract behind the Launchpad of [Arclune](https://arclune-app.vercel.app), which runs on Robinhood Chain.
+The Solidity contract behind the Launchpad of [Arclune](https://arclune-apps.vercel.app), which runs on Robinhood Chain.
 
 Arclune deploys no contract of its own. `ArcluneToken` is deployed by each creator from their own wallet, and the token
 starts its own Uniswap v4 pool in its constructor. Nothing in this repository is a registry, a factory or a proxy that
